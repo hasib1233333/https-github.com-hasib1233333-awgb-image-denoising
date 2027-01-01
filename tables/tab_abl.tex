@@ -1,0 +1,25 @@
+\begin{table}[!tb]
+\caption{Ablation on the 80 grayscale images: mean PSNR (dB) and SSIM. The rows of the first and third blocks use the same $I_w$ and $I_b$ and differ only in the weight. Oracle weights use the clean image}\label{tab:abl}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}l*{6}{c}@{}}
+\toprule
+ & \multicolumn{2}{c}{$\sigma=15$} & \multicolumn{2}{c}{$\sigma=25$} & \multicolumn{2}{c}{$\sigma=50$} \\
+Weight & PSNR & SSIM & PSNR & SSIM & PSNR & SSIM \\
+\midrule
+$I_w$ only ($w=0$) & 29.13 & 0.807 & 26.63 & 0.720 & 23.59 & 0.587 \\
+$I_b$ only ($w=1$) & 29.66 & 0.822 & 26.76 & 0.700 & 22.58 & 0.482 \\
+Plain average ($w=1/2$) & 29.94 & 0.830 & 27.22 & 0.733 & 23.72 & 0.564 \\
+Percentile map (submitted version) & 29.71 & 0.818 & 27.19 & 0.735 & 23.90 & 0.601 \\
+Inverted percentile map & 29.62 & 0.827 & 26.73 & 0.708 & 22.99 & 0.504 \\
+Local-variance map & 29.61 & 0.815 & 27.10 & 0.731 & 23.84 & 0.598 \\
+\textbf{Noise-normalized map, Eq.~(\ref{eq:w})} & 29.91 & 0.828 & 27.28 & 0.739 & 23.98 & 0.604 \\
+\midrule
+Complete filter as first submitted & 29.43 & 0.812 & 26.92 & 0.727 & 23.74 & 0.592 \\
+\midrule
+Oracle: best constant per image & 30.01 & 0.833 & 27.27 & 0.737 & 23.92 & 0.595 \\
+Oracle: best weight per $7\times7$ window & 30.25 & 0.843 & 27.57 & 0.754 & 24.37 & 0.626 \\
+Oracle: best weight per pixel & 31.83 & 0.884 & 29.10 & 0.817 & 25.99 & 0.723 \\
+\botrule
+\end{tabular}
+\end{table}

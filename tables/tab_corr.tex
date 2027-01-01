@@ -1,0 +1,21 @@
+\begin{table}[!tb]
+\caption{Error statistics of the two branches and the resulting fusion, mean over the 80 grayscale images. In the joint form the range kernel is computed from $I_w$; all other settings are equal}\label{tab:corr}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & $\sigma=15$ & $\sigma=25$ & $\sigma=50$ \\
+\midrule
+Error correlation $\rho$, self-guided & 0.762 & 0.771 & 0.711 \\
+Error correlation $\rho$, joint & 0.823 & 0.872 & 0.882 \\
+MSE of $I_w$ & 86.1 & 155.0 & 313.6 \\
+MSE of $I_b$, self-guided & 76.5 & 145.2 & 368.0 \\
+MSE of $I_b$, joint & 93.3 & 161.2 & 318.4 \\
+\midrule
+PSNR, plain average, self-guided & 29.94 & 27.22 & 23.72 \\
+PSNR, plain average, joint & 29.51 & 26.91 & 23.78 \\
+PSNR, Eq.~(\ref{eq:w}), self-guided (AWGB) & 29.91 & 27.28 & 23.98 \\
+PSNR, Eq.~(\ref{eq:w}), joint & 29.36 & 26.83 & 23.78 \\
+\botrule
+\end{tabular}
+\end{table}

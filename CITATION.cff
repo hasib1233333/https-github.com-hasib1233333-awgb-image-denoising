@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "AWGB: Adaptive Wavelet-Guided Bilateral Image Denoising"
+type: software
+authors:
+  - family-names: Hasibuzzaman
+    given-names: Md
+    affiliation: "Department of Electrical Engineering, National Taipei University, Taiwan"
+    email: hsbuzzaman@gmail.com
+repository-code: "https://github.com/hasib1233333/https-github.com-hasib1233333-awgb-image-denoising"
+license: MIT
+version: 1.0.0
+date-released: 2027-01-01

@@ -1,0 +1,30 @@
+\begin{table}[!tb]
+\caption{Run time and peak additional memory on one CPU core, with PSNR on BSD68 at $\sigma=25$. The ratio is the run time relative to AWGB for the $481\times321$ image}\label{tab:cost}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & $481\times321$ (ms) & $512\times512$ (ms) & Ratio & Memory (MB) & PSNR (dB) \\
+\midrule
+Gaussian & 2.6 & 7.2 & 0.14 & 0.0 & 25.69 \\
+Median & 3.0 & 8.1 & 0.17 & 0.0 & 24.56 \\
+Guided filter ($\hat\sigma$) & 4.7 & 10.9 & 0.26 & 4.7 & 26.59 \\
+Bilateral branch, $I_b$ & 6.0 & 13.1 & 0.34 & 0.0 & 26.68 \\
+Bilateral ($\hat\sigma$) & 8.7 & 17.9 & 0.48 & 0.1 & 26.80 \\
+BayesShrink, $I_w$ & 9.2 & 24.3 & 0.51 & 2.9 & 26.55 \\
+MRBF & 14.9 & 31.6 & 0.83 & 3.6 & 27.13 \\
+\textbf{AWGB} & 18.0 & 34.0 & 1.00 & 5.3 & 27.20 \\
+GBFMNT & 20.2 & 41.3 & 1.13 & 5.3 & 26.65 \\
+AWGB-S & 39.7 & 89.1 & 2.21 & 5.3 & 27.29 \\
+TV (Chambolle) & 85.9 & 149 & 4.78 & 12.8 & 27.20 \\
+Cycle spinning (16) & 97.5 & 258 & 5.43 & 5.2 & 27.10 \\
+NLM ($\hat\sigma$) & 104 & 176 & 5.78 & 1.2 & 26.83 \\
+SURE-LET & 115 & 217 & 6.43 & 79.9 & 27.88 \\
+Sliding DCT & 220 & 342 & 12 & 6.5 & 27.70 \\
+FFDNet & 326 & 577 & 18 & 38.0 & 28.71 \\
+BLS-GSM & 1138 & 1803 & 63 & 325.4 & 27.87 \\
+DnCNN-B & 1655 & 3239 & 92 & 186.6 & 28.74 \\
+BM3D & 8456 & 14033 & 471 & 82.2 & 28.34 \\
+\botrule
+\end{tabular}
+\end{table}

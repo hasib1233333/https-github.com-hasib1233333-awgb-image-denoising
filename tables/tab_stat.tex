@@ -1,0 +1,27 @@
+\begin{table}[!tb]
+\caption{PSNR of AWGB minus PSNR of the other method (dB), per noise level, over the $n=80$ grayscale images: mean with the half-width of its 95\% confidence interval, and Holm-corrected $p$ value of the Wilcoxon signed-rank test. Positive values favor AWGB}\label{tab:stat}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l*{3}{cc}@{}}
+\toprule
+ & \multicolumn{2}{c}{$\sigma=15$} & \multicolumn{2}{c}{$\sigma=25$} & \multicolumn{2}{c}{$\sigma=50$} \\
+Compared with & Difference & $p$ & Difference & $p$ & Difference & $p$ \\
+\midrule
+Bilateral ($\hat\sigma$) & $+0.62\pm0.12$ & $2.1\times10^{-12}$ & $+0.39\pm0.08$ & $2.5\times10^{-12}$ & $+0.55\pm0.14$ & $1.1\times10^{-12}$ \\
+Guided filter ($\hat\sigma$) & $+0.62\pm0.09$ & $1.8\times10^{-13}$ & $+0.62\pm0.11$ & $1.8\times10^{-13}$ & $+1.22\pm0.21$ & $1.9\times10^{-13}$ \\
+NLM ($\hat\sigma$) & $+0.48\pm0.12$ & $2.4\times10^{-9}$ & $+0.32\pm0.13$ & $8.3\times10^{-6}$ & $+0.26\pm0.12$ & $1.5\times10^{-4}$ \\
+TV (Chambolle) & $+0.35\pm0.14$ & $4.2\times10^{-5}$ & $-0.03\pm0.09$ & 0.401 & $-0.12\pm0.06$ & $5.9\times10^{-6}$ \\
+BayesShrink, $I_w$ & $+0.78\pm0.05$ & $1.8\times10^{-13}$ & $+0.65\pm0.04$ & $1.8\times10^{-13}$ & $+0.38\pm0.03$ & $1.8\times10^{-13}$ \\
+Bilateral branch, $I_b$ & $+0.25\pm0.08$ & $6.1\times10^{-10}$ & $+0.52\pm0.13$ & $1.8\times10^{-13}$ & $+1.40\pm0.23$ & $1.9\times10^{-13}$ \\
+GBFMNT & $+0.67\pm0.07$ & $1.8\times10^{-13}$ & $+0.54\pm0.06$ & $1.9\times10^{-13}$ & $+0.43\pm0.05$ & $1.9\times10^{-13}$ \\
+MRBF & $+0.26\pm0.07$ & $3.1\times10^{-8}$ & $+0.03\pm0.08$ & 0.401 & $-0.22\pm0.06$ & $1.5\times10^{-8}$ \\
+Cycle spinning (16) & $+0.14\pm0.06$ & $4.9\times10^{-5}$ & $+0.09\pm0.04$ & $1.4\times10^{-4}$ & $+0.03\pm0.03$ & 0.105 \\
+Sliding DCT & $-0.60\pm0.11$ & $4.4\times10^{-12}$ & $-0.59\pm0.10$ & $2.7\times10^{-13}$ & $-0.27\pm0.07$ & $1.3\times10^{-9}$ \\
+SURE-LET & $-0.61\pm0.10$ & $6.6\times10^{-13}$ & $-0.75\pm0.09$ & $1.8\times10^{-13}$ & $-0.63\pm0.09$ & $3.2\times10^{-13}$ \\
+BLS-GSM & $-0.65\pm0.10$ & $6.6\times10^{-13}$ & $-0.73\pm0.08$ & $1.8\times10^{-13}$ & $-0.59\pm0.08$ & $3.2\times10^{-13}$ \\
+BM3D & $-1.22\pm0.16$ & $1.8\times10^{-13}$ & $-1.30\pm0.17$ & $1.8\times10^{-13}$ & $-1.24\pm0.15$ & $1.8\times10^{-13}$ \\
+FFDNet & $-1.64\pm0.16$ & $1.8\times10^{-13}$ & $-1.66\pm0.18$ & $1.8\times10^{-13}$ & $-1.25\pm0.21$ & $1.5\times10^{-12}$ \\
+DnCNN-B & $-1.71\pm0.15$ & $1.8\times10^{-13}$ & $-1.68\pm0.17$ & $1.8\times10^{-13}$ & $-1.20\pm0.19$ & $1.5\times10^{-12}$ \\
+\botrule
+\end{tabular}
+\end{table}

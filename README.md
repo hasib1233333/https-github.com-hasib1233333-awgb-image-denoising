@@ -21,8 +21,8 @@ AWGB-S is a slower variant that averages the wavelet estimate over 2×2 shifts.
 ## Install
 
 ```bash
-git clone https://github.com/hasib1233333/awgb-image-denoising.git
-cd awgb-image-denoising
+git clone https://github.com/hasib1233333/https-github.com-hasib1233333-awgb-image-denoising.git
+cd https-github.com-hasib1233333-awgb-image-denoising
 pip install -r requirements.txt
 python test_awgb.py
 ```

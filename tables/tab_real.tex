@@ -1,0 +1,30 @@
+\begin{table}[!tb]
+\caption{Real camera noise: mean PSNR (dB) and SSIM on 100 PolyU scenes with three sources for the noise level: the standard estimate of Eq.~(\ref{eq:mad}), the same rule on the second wavelet level, and the true level computed from the reference. Dashes: no noise input, or not run}\label{tab:real}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}l*{6}{c}@{}}
+\toprule
+ & \multicolumn{2}{c}{Level-1 estimate} & \multicolumn{2}{c}{Level-2 estimate} & \multicolumn{2}{c}{True level} \\
+Method & PSNR & SSIM & PSNR & SSIM & PSNR & SSIM \\
+\midrule
+Noisy input & 35.97 & 0.909 & -- & -- & -- & -- \\
+Gaussian & 36.52 & 0.948 & -- & -- & -- & -- \\
+Bilateral ($\hat\sigma$) & 36.32 & 0.923 & 37.28 & 0.952 & 37.47 & 0.956 \\
+Guided filter ($\hat\sigma$) & 36.38 & 0.925 & 37.31 & 0.950 & 37.59 & 0.954 \\
+NLM ($\hat\sigma$) & 35.99 & 0.910 & 37.07 & 0.948 & 37.85 & 0.962 \\
+TV (Chambolle) & 36.48 & 0.926 & 37.41 & 0.951 & 37.76 & 0.958 \\
+BayesShrink, $I_w$ & 36.05 & 0.911 & 36.70 & 0.932 & 37.09 & 0.944 \\
+Bilateral branch, $I_b$ & 36.17 & 0.917 & 37.05 & 0.946 & 37.36 & 0.953 \\
+\textbf{AWGB} & 36.15 & 0.916 & 36.96 & 0.942 & 37.33 & 0.950 \\
+\midrule
+Cycle spinning (16) & 36.04 & 0.911 & -- & -- & -- & -- \\
+Sliding DCT & 36.09 & 0.914 & 37.07 & 0.945 & 37.81 & 0.960 \\
+SURE-LET & 36.08 & 0.913 & 33.42 & 0.809 & 26.02 & 0.503 \\
+BLS-GSM & 36.09 & 0.913 & -- & -- & -- & -- \\
+BM3D & 36.03 & 0.911 & -- & -- & -- & -- \\
+\midrule
+FFDNet & 36.05 & 0.912 & 36.75 & 0.933 & 37.49 & 0.951 \\
+DnCNN-B & 36.11 & 0.913 & -- & -- & -- & -- \\
+\botrule
+\end{tabular}
+\end{table}
